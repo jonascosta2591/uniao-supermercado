@@ -48,9 +48,9 @@ export default function Header() {
               <Image
                 src="/Logo.png"
                 alt="Logo"
-                width={400}
-                height={160}
-                className="h-24 md:h-16 w-auto"
+                width={150}
+                height={60}
+                className="h-11 md:h-16 w-auto"
               />
             </Link>
 
@@ -111,7 +111,7 @@ export default function Header() {
               {/* Carrinho de Compras */}
               <button
                 onClick={() => setIsCartOpen(true)}
-                className="relative text-yellow-600 hover:text-yellow-900 transition"
+                className="relative text-yellow-600 cursor-pointer hover:text-yellow-900 transition"
               >
                 <FaShoppingCart className="text-2xl" />
                 {cartItems > 0 && (
@@ -122,7 +122,7 @@ export default function Header() {
               </button>
 
               {/* Botão Fale Conosco */}
-              <button className="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-full transition flex items-center gap-2">
+              <button className="bg-red-600 cursor-pointer hover:bg-red-700 text-white px-6 py-2 rounded-full transition flex items-center gap-2">
                 <BsChatDots />
                 Fale Conosco
               </button>

@@ -189,7 +189,7 @@ export default function ProdutosPage() {
                     </div>
                     <button
                       onClick={() => handleAddToCart(product)}
-                      className="bg-yellow-600 hover:bg-yellow-700 text-white p-3 rounded-full transition"
+                      className="bg-yellow-600 cursor-pointer hover:bg-yellow-700 text-white p-3 rounded-full transition"
                     >
                       <FaShoppingCart />
                     </button>
